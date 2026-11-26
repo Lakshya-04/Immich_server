@@ -1,0 +1,15 @@
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    eth1:
+      dhcp4: yes
+      dhcp6: no
+      accept-ra: no
+      link-local: [ ]
+      networkmanager:
+        passthrough:
+          ipv4.dhcp-timeout: "2147483647"
+          ipv4.may-fail: "no"
+          connection.autoconnect-priority: "100"
+          connection.autoconnect-retries: "0"

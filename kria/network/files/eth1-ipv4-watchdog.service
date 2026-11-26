@@ -1,0 +1,7 @@
+[Unit]
+Description=Ensure eth1 has IPv4
+After=NetworkManager.service
+Wants=NetworkManager.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/eth1-ipv4-watchdog.sh

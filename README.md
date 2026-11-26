@@ -32,3 +32,4 @@ Production config for Immich on an AMD Kria KR260 (Ubuntu, arm64, library on a s
 - `kria/scripts/pull-kria-immich-db.sh` - run on another machine to pull the latest DB dumps (keeps 3).
 
 Manual update: `docker compose pull && docker compose up -d`. Take a DB dump first.
+- `kria/network/` - fixes IPv4-less boots on the Kria (netplan cleanup, `eth1` watchdog, NTP and clock persistence). See `kria/network/README.md`.
