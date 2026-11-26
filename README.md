@@ -8,7 +8,7 @@ close
 docker compose down
 
 Backup of example takeout
-./immich-go -server=http://172.20.148.18:2283 -key=5hFqcL5RNaxPZtZbFa5HAwxQdkEcIdpqhsopdFww upload -google-photos takeout-20250123T031447Z-00*.zip 
+./immich-go -server=http://172.20.148.18:2283 -key=<YOUR_IMMICH_API_KEY> upload -google-photos takeout-20250123T031447Z-00*.zip 
 
 
 Manual Backup of Immich
